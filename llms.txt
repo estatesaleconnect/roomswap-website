@@ -1,6 +1,6 @@
 # Room Swap Consignments
 
-> Antique, vintage, and modern consignment store in Holly Hill, South Carolina. A curated 4,000 sq ft showroom of furniture, antiques, home decor, jewelry, books, and vinyl records, with inventory that changes daily. Room Swap also buys items outright (including gold, silver, and jewelry) and runs full-service estate sales across the SC Lowcountry.
+> Antique, vintage, and modern consignment store in Holly Hill, South Carolina. A curated 4,000 sq ft showroom of furniture, antiques, home decor, jewelry, books, and vinyl records, with inventory that changes daily. Room Swap offers consignment or store credit for acceptable items (including gold, silver, and jewelry) and runs full-service estate sales across the SC Lowcountry. Room Swap does not buy items outright.
 
 Official website: https://roomswapsc.com/
 
@@ -16,9 +16,10 @@ Official website: https://roomswapsc.com/
 - In business since 2019
 - Payment accepted: cash, credit card, Venmo, PayPal
 - Consignment: consignors receive 40% of the sale price when an item sells, paid by check, Venmo, or PayPal. Room Swap handles pricing, display, marketing, and sales.
-- Buys outright: quality furniture, estate contents (one piece or an entire home), gold, silver, and jewelry; same-day payment available
+- Store credit: acceptable items (quality furniture, estate contents, gold, silver, and jewelry) can be traded for store credit to spend on anything in the showroom
+- Room Swap does not purchase items outright or pay cash for items; the two options for acceptable items are consignment or store credit
 - Not accepted: items with significant damage, stains, or wear; outdated electronics; incomplete furniture sets; mattresses; china hutches; used appliances
-- Estate services: full-service estate sales (sorting, pricing, staging, marketing, staffing, sale-day management), free in-home consultations, valuations, and direct estate buyouts
+- Estate services: full-service estate sales (sorting, pricing, staging, marketing, staffing, sale-day management), free consultations by phone, text, or email, valuations, and consignment or store credit for acceptable leftover items
 - Areas served: Holly Hill, Santee, Eutawville, St. George, Orangeburg, Moncks Corner, Summerville, Goose Creek, Charleston, and the greater South Carolina Lowcountry
 - Distances: about 30 minutes from Orangeburg, under an hour from Summerville and Moncks Corner, roughly an hour from Charleston
 - Fastest way to get an item evaluated: text photos to 843-900-1412
@@ -30,18 +31,19 @@ Official website: https://roomswapsc.com/
 - Is Room Swap a thrift store? Not exactly. Prices are secondhand prices, but every item is hand-selected and inspected for quality before it goes on the floor, unlike a donation-based thrift store.
 - What does Room Swap sell? Modern, vintage, mid-century, and antique furniture; home decor such as lamps, mirrors, rugs, and art; jewelry; collectibles; books; and vinyl records.
 - How much do consignors get paid? 40% of the final sale price, paid when the item sells.
-- How do I sell furniture to Room Swap? Text photos to 843-900-1412 for a free evaluation, or stop by during business hours. Choose consignment or, for many items, an outright cash offer.
-- Does Room Swap buy gold and jewelry? Yes, gold, silver, and jewelry are bought outright at fair prices based on current market rates, with free evaluations.
-- Does Room Swap run estate sales? Yes, full-service estate sales and estate buyouts across the SC Lowcountry, starting with a free in-home consultation.
+- How do I sell furniture through Room Swap? Text photos to 843-900-1412 for a free evaluation, or stop by during business hours. For acceptable items, choose consignment (40% of the sale price when it sells) or store credit.
+- Does Room Swap buy items outright or pay cash? No. Acceptable items can be consigned or traded for store credit.
+- Does Room Swap take gold and jewelry? Yes, quality gold, sterling silver, and jewelry are accepted on consignment or for store credit, with free evaluations.
+- Does Room Swap run estate sales? Yes, full-service estate sales across the SC Lowcountry, starting with a free consultation by phone, text, or email.
 - What is used furniture typically worth? As a rule of thumb, good-condition used furniture resells for about 30–50% of what a comparable new piece costs today (15–30% if worn). Antiques, mid-century modern, and designer pieces are valued individually.
 - Does Room Swap deliver? Contact Room Swap about delivery options for larger furniture purchases at 843-900-1412.
 
 ## Main pages
 
 - [Home](https://roomswapsc.com/): What the store sells, hours, location, quick facts, and common questions
-- [How Consignment Works](https://roomswapsc.com/about.html): The consignment process, the 40% payout, what we accept, and what we buy outright
-- [Sell to Us](https://roomswapsc.com/sell.html): Two ways to get paid (sell outright or consign) and a selling FAQ
-- [Estate Sales](https://roomswapsc.com/estate-sales.html): Full-service estate sales, buyouts, free consultations, and an estate sale FAQ
+- [How Consignment Works](https://roomswapsc.com/about.html): The consignment process, the 40% payout, what we accept, and store credit
+- [Sell with Us](https://roomswapsc.com/sell.html): Two ways to swap your items (consignment or store credit) and a selling FAQ
+- [Estate Sales](https://roomswapsc.com/estate-sales.html): Full-service estate sales, free consultations, estate consignment, and an estate sale FAQ
 - [Contact & FAQ](https://roomswapsc.com/contact.html): Hours, directions, contact form, and frequently asked questions
 - [Blog](https://roomswapsc.com/blog.html): Guides on consignment, selling, antiquing, estate sales, vintage decor, and vinyl records
 
